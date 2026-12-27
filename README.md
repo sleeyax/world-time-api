@@ -4,6 +4,8 @@
 
 Fast, reliable and up to date alternative to [worldtimeapi.org](http://worldtimeapi.org/). It returns the current local time details for a given timezone or IP address in JSON (or plain text) format.
 
+Also available on [API.market](https://api.market/store/sleeyax/world-time-api)
+
 ## Feature Comparison
 
 Comparison of APIs that provide similar functionality.
