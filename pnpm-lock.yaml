@@ -15,11 +15,11 @@ importers:
         specifier: ^10.0.1
         version: 10.2.0
       timezonecomplete:
-        specifier: 5.15.1
-        version: 5.15.1
+        specifier: 5.17.2
+        version: 5.17.2
       tzdata:
         specifier: ^1.0.44
-        version: 1.0.54
+        version: 1.0.56
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^4.20250801.0
@@ -1268,8 +1268,8 @@ packages:
     resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
     engines: {node: '>=18'}
 
-  timezonecomplete@5.15.1:
-    resolution: {integrity: sha512-sOWaPGWg151fJ0y/Ezlnu/pY0+YKKDEp4hu6+BFDXJJGV/11E71yqGuUKems9NJJSlcHjqJkhA+uZhY2PAz56A==}
+  timezonecomplete@5.17.2:
+    resolution: {integrity: sha512-uZqlE2x6VyMlRaSNhkOTgT2Q/cWK0X+sfbiAljvVlc+jbDxXb8SI940rXb7VtOa73dYZoyQa7ak1q56oae6VmA==}
 
   tinybench@2.9.0:
     resolution: {integrity: sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==}
@@ -1309,11 +1309,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  tzdata@1.0.49:
-    resolution: {integrity: sha512-J2C/XN+xQseAeUFzRsOxyNPspJEtIT7KhBMKQC2ljd3LW4qm2KVAavC+OPpUYwD26dk4FpnmyJRPnNZ8lrArVA==}
-
-  tzdata@1.0.54:
-    resolution: {integrity: sha512-bRBC7nzI5YTVH8yJBherqXrsGOLiLsnbb5wITUEUq6wnhDKiK2+BfNKI/z9YkHnO8Ms3+CZfLOOAp/u/7pGxQA==}
+  tzdata@1.0.56:
+    resolution: {integrity: sha512-lFfBduw3ihRcVVcVHjw7Lnss0BZ3IFmj+DhUfiVytBWR4+IvP2vssCBf2G3gdHQLaa801krABlfdoFWtJDk//w==}
 
   undici-types@5.26.5:
     resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
@@ -2422,9 +2419,9 @@ snapshots:
 
   supports-color@10.2.2: {}
 
-  timezonecomplete@5.15.1:
+  timezonecomplete@5.17.2:
     dependencies:
-      tzdata: 1.0.49
+      tzdata: 1.0.56
 
   tinybench@2.9.0: {}
 
@@ -2454,9 +2451,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  tzdata@1.0.49: {}
-
-  tzdata@1.0.54: {}
+  tzdata@1.0.56: {}
 
   undici-types@5.26.5: {}
 
