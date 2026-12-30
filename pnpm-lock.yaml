@@ -15,8 +15,8 @@ importers:
         specifier: ^10.0.1
         version: 10.2.0
       timezonecomplete:
-        specifier: 5.17.2
-        version: 5.17.2
+        specifier: 6.0.1
+        version: 6.0.1
       tzdata:
         specifier: ^1.0.44
         version: 1.0.56
@@ -1268,8 +1268,8 @@ packages:
     resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
     engines: {node: '>=18'}
 
-  timezonecomplete@5.17.2:
-    resolution: {integrity: sha512-uZqlE2x6VyMlRaSNhkOTgT2Q/cWK0X+sfbiAljvVlc+jbDxXb8SI940rXb7VtOa73dYZoyQa7ak1q56oae6VmA==}
+  timezonecomplete@6.0.1:
+    resolution: {integrity: sha512-2IrIHPNaBwzeHicmcj0ZkXELSJU4lG43mElWVetmNbKAAjphzI4OwhBDuXjbFsYNsvfmtDJkoblNw56RS9bMNw==}
 
   tinybench@2.9.0:
     resolution: {integrity: sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==}
@@ -2419,9 +2419,7 @@ snapshots:
 
   supports-color@10.2.2: {}
 
-  timezonecomplete@5.17.2:
-    dependencies:
-      tzdata: 1.0.56
+  timezonecomplete@6.0.1: {}
 
   tinybench@2.9.0: {}
 
