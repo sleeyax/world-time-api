@@ -28,7 +28,7 @@
   "dependencies": {
     "hono": "^4.8.10",
     "ip-address": "^10.0.1",
-    "timezonecomplete": "5.17.2",
+    "timezonecomplete": "6.0.1",
     "tzdata": "^1.0.44"
   },
   "devDependencies": {
